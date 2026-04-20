@@ -7,7 +7,17 @@ module.exports = {
   ],
   presets: [require("nativewind/preset")],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        primary: '#1C1B1F',
+        secondary: '#E9E9E7',
+        white: '#ffffff',
+      },
+      fontFamily: {
+        fellix: ['Fellix_400Regular'],
+        sans: ['Fellix_400Regular'],
+      }
+    },
   },
   plugins: [],
 }

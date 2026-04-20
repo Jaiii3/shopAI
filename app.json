@@ -1,7 +1,15 @@
 {
   "expo": {
-    "name": "secondapp",
+    "name": "ShopAI",
     "slug": "secondapp",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAFAFA"
+    },
+    "plugins": [
+      "expo-font"
+    ]
   }
 }
